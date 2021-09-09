@@ -19,4 +19,4 @@ Using `packer`
 use {"adisen99/apprentice.nvim", requires = {"rktjmp/lush.nvim"}}
 ```
 
-Refer [Usage page](https://github.com/adisen99/apprentice/wiki/Usage) on dark and light themes switching and cursor inversions.
+Refer [Usage page](https://github.com/adisen99/apprentice.nvim/wiki/Usage) on dark and light themes switching and cursor inversions.
